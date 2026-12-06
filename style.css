@@ -1,0 +1,187 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #0d0d0d;
+    color: #eaeaea;
+    font-family: monospace;
+    padding: 24px;
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+/* الهيدر */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #222;
+}
+
+header h1 {
+    font-size: 20px;
+    letter-spacing: 3px;
+}
+
+nav {
+    display: flex;
+    gap: 16px;
+}
+
+nav a {
+    color: #888;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #fff;
+}
+
+/* شاشة البداية */
+.intro-screen {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 18px;
+}
+
+.intro-screen h2 {
+    font-size: 28px;
+    font-weight: normal;
+}
+
+form {
+    display: flex;
+    gap: 8px;
+}
+
+input {
+    flex: 1;
+    background: #161616;
+    border: 1px solid #333;
+    color: #fff;
+    padding: 12px 14px;
+    font-family: monospace;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #fff;
+}
+
+button {
+    background: #27b644;
+    color: #000000;
+    border: none;
+    padding: 6px 14px ;
+    margin: 6px;
+    border-radius: 700px;
+    font-family: monospace;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #098b00;
+}
+
+/* قائمة المهارات اللي بتتضاف */
+#skills-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+#skills-list li {
+    background: #1a1a1a;
+    border: 1px solid #333;
+    padding: 6px 12px;
+    font-size: 13px;
+}
+
+/* باقي الأقسام */
+.hidden {
+    display: none;
+}
+
+main section {
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid #222;
+}
+
+main h2 {
+    font-size: 18px;
+    color: #888;
+    margin-bottom: 16px;
+}
+
+article {
+    background: #141414;
+    border: 1px solid #222;
+    padding: 20px;
+}
+
+article h3 {
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+article p {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+footer {
+    margin-top: 64px;
+    padding: 24px 0;
+    color: #555;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+#sunset-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+body {
+    background-color: #090514;
+    color: #ffffff;
+    font-family: monospace;
+    padding: 24px;
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+input {
+    flex: 1;
+    background: rgba(15, 10, 28, 0.55);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    padding: 12px 14px;
+    font-family: monospace;
+    font-size: 15px;
+    outline: none;
+}
+
+#skills-list li,
+article {
+    background: rgba(15, 10, 28, 0.55);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+}
